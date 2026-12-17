@@ -1,6 +1,6 @@
-## v1.1.48-pre.3 (prerelease)
+## v1.1.48 (patch)
 
-Changes since v1.1.48-pre.2:
+Changes since v1.1.47:
 
-- Bump Polyfill from 11.4.5 to 12.0.0 (dependabot[bot])
+- ci: call the shared Update SDKs workflow instead of the inline script (#92) (matt-edmondson)
 
