@@ -897,11 +897,26 @@ Changes since v1.0.0:
 
 - Bump MSTest.TestAdapter from 3.6.3 to 3.6.4 (dependabot[bot])
 
-## v1.0.0
+## v1.0.0 (major)
 
-Changes since v1.0.0-alpha.22:
-
-- Bump MSTest.TestFramework from 3.6.3 to 3.6.4 (dependabot[bot])
+- Update VERSION (matt-edmondson)
+- Migrate ktsu.io to ktsu namespace (matt-edmondson)
+- 1.0.0-alpha.4 (matt-edmondson)
+- Update Directory.Build.targets (matt-edmondson)
+- Update dotnet.yml (matt-edmondson)
+- Update dotnet.yml (matt-edmondson)
+- Update dotnet.yml (matt-edmondson)
+- Update Directory.Build.targets (matt-edmondson)
+- Update Directory.Build.props (matt-edmondson)
+- Update ScopedAction.csproj (matt-edmondson)
+- Update build config (matt-edmondson)
+- Update LICENSE (matt-edmondson)
+- Update nuget.config (matt-edmondson)
+- Update nuget.config (matt-edmondson)
+- Add github package support (matt-edmondson)
+- Dont automatically run the OnOpen in the trivial constructor, derived classes should call it explicitly (matt-edmondson)
+- Allow delegates to be set in derived constructors (matt-edmondson)
+- Initial commit (matt-edmondson)
 
 ## v1.0.0-alpha.22 (prerelease)
 
